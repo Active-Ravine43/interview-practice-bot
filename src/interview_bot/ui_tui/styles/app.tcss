@@ -1,0 +1,287 @@
+/* Interview Practice Bot — Dark theme */
+
+Screen {
+    background: #0d0d0f;
+    color: #d4d4d8;
+}
+
+/* ── Shared ────────────────────────────────────────────── */
+
+Header {
+    background: #141618;
+    color: #b8954a;
+    text-style: bold;
+}
+
+Footer {
+    background: #141618;
+    color: #808a94;
+}
+
+Button {
+    background: #1c1e22;
+    color: #d0d3d8;
+    border: solid #2a2d30;
+}
+
+Button:hover {
+    background: #2a2d30;
+    border: solid #5a7a94;
+}
+
+Button.primary {
+    background: #5a7a94;
+    color: #ffffff;
+    border: solid #7b9bb8;
+}
+
+Button.danger {
+    background: #3a1a1a;
+    color: #d08080;
+    border: solid #8a4242;
+}
+
+Input {
+    background: #1c1e22;
+    color: #d0d3d8;
+    border: solid #2a2d30;
+}
+
+Input:focus {
+    border: solid #5a7a94;
+}
+
+/* ── Profile List ─────────────────────────────────────── */
+
+#profile-list {
+    width: 100%;
+    height: 1fr;
+}
+
+#empty-state {
+    width: 100%;
+    height: 1fr;
+    content-align: center middle;
+    color: #8a9099;
+}
+
+ListView Static {
+    height: auto;
+    width: 100%;
+}
+
+/* ── Profile Detail ───────────────────────────────────── */
+
+#profile-header {
+    height: auto;
+    padding: 1 2;
+    background: #141618;
+}
+
+#profile-stats {
+    height: auto;
+    padding: 1 2;
+    border-bottom: solid #2a2d30;
+}
+
+#profile-actions {
+    height: auto;
+}
+
+#profile-detail {
+    height: 1fr;
+}
+
+#tab-content {
+    height: 1fr;
+    overflow-y: auto;
+}
+
+#tab-content Static {
+    height: auto;
+    width: 100%;
+}
+
+#tab-content Label {
+    height: auto;
+}
+
+#empty-container {
+    height: auto;
+}
+
+#create-form, #edit-form {
+    height: auto;
+    max-height: 100%;
+}
+
+#create-actions, #edit-actions {
+    height: auto;
+    margin-top: 1;
+}
+
+#create-status {
+    height: auto;
+    color: #8a9099;
+    text-style: italic;
+}
+
+/* ── Interview Session ────────────────────────────────── */
+
+#interview-chat {
+    height: 2fr;
+    border-bottom: solid #2a2d30;
+    padding: 1 2;
+    overflow-y: auto;
+}
+
+#interview-input-area {
+    height: auto;
+    min-height: 5;
+    padding: 1 2;
+}
+
+#input-actions {
+    height: auto;
+    margin-top: 1;
+}
+
+#interview-container {
+    height: 1fr;
+}
+
+#answer-input {
+    height: 4;
+    border: solid #2a2d30;
+    background: #1c1e22;
+}
+
+#progress-label {
+    height: 1;
+    padding: 0 2;
+    color: #8a9099;
+    text-style: italic;
+}
+
+#progress-bar {
+    height: 1;
+    background: #2a2d30;
+}
+
+.message-interviewer {
+    color: #7b9bb8;
+    padding: 1 0;
+    height: auto;
+    width: 100%;
+}
+
+.message-candidate {
+    color: #b8954a;
+    padding: 1 0;
+    height: auto;
+    width: 100%;
+}
+
+/* ── Session Review ───────────────────────────────────── */
+
+#review-container {
+    height: 1fr;
+    overflow-y: auto;
+}
+
+#review-header {
+    height: auto;
+    width: 100%;
+}
+
+#review-evaluation {
+    height: auto;
+}
+
+#review-evaluation Label {
+    height: auto;
+    width: 100%;
+}
+
+#review-answers {
+    height: auto;
+}
+
+#review-answers Static {
+    height: auto;
+    width: 100%;
+}
+
+#review-actions {
+    height: auto;
+    margin-top: 1;
+}
+
+EvaluationPanel {
+    height: auto;
+}
+
+#overall-score {
+    content-align: center middle;
+    height: auto;
+    padding: 2;
+}
+
+.score-high {
+    color: #5a8a5a;
+}
+
+.score-mid {
+    color: #b8954a;
+}
+
+.score-low {
+    color: #b85a5a;
+}
+
+/* ── Question Bank ────────────────────────────────────── */
+
+#question-bank {
+    height: 1fr;
+}
+
+#category-tabs {
+    height: 3;
+    border-bottom: solid #2a2d30;
+}
+
+#question-list {
+    height: 1fr;
+    overflow-y: auto;
+}
+
+#question-list Label {
+    height: auto;
+}
+
+#question-list Static {
+    height: auto;
+    width: 100%;
+}
+
+#question-actions {
+    height: auto;
+    margin-top: 1;
+}
+
+/* ── Settings ─────────────────────────────────────────── */
+
+#settings-form {
+    width: 60%;
+    margin: 2 0;
+}
+
+.form-field {
+    height: auto;
+    padding: 1 0;
+}
+
+.form-label {
+    color: #8a9099;
+    width: 20;
+}
